@@ -17,6 +17,6 @@ Desenvolvedor full stack no Brasil, com foco em **PHP e MySQL**. Trabalho com de
 
 ## Com o que trabalho
 
-**Back-end:** PHP, MySQL, CodeIgniter, ScriptCase
-**Front-end:** HTML, CSS, JavaScript
-**Jogos e arte:** Unity, C#, Photoshop, PaintTool SAI
+- **Back-end:** PHP, MySQL, CodeIgniter, ScriptCase
+- **Front-end:** HTML, CSS, JavaScript
+- **Jogos e arte:** Unity, C#, Photoshop, PaintTool SAI
